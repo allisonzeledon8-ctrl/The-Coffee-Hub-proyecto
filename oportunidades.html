@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofertas Laborales - The Coffee Hub</title>
+  <link rel="stylesheet" href="opor.css">
+  <link rel="stylesheet" href="navbardos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+
+ <div id="navbar-container"></div>
+
+<!-- Banner -->
+<section class="banner">
+  <div class="banner-content">
+    <h1>Ofertas de Empleo Actuales</h1>
+    <p>Conectamos talento con las mejores oportunidades del sector</p>
+    <a href="#ofertas" class="scroll-arrow">
+      <i class="fa-solid fa-arrow-down"></i>
+    </a>
+  </div>
+</section>
+
+<!-- Ofertas -->
+<section id="ofertas" class="ofertas-section">
+  <div class="ofertas-grid">
+    
+    <!-- Tarjeta 1 -->
+    <div class="oferta-card">
+      <div class="oferta-header">
+        <div>
+          <h3>Barista Senior</h3>
+          <p class="empresa">Café Premium Nicaragua</p>
+        </div>
+        <span class="tipo empleo">Tiempo Completo</span>
+      </div>
+      <p class="ubicacion"><i class="fa-solid fa-location-dot"></i> Managua</p>
+      <p class="salario">$500 - $700</p>
+      <h4>Requisitos:</h4>
+      <div class="tags">
+        <span>2+ años de Experiencia</span>
+        <span>Latte Art</span>
+        <span>Conocimiento de cafés de especialidad</span>
+      </div>
+      <button class="btn-aplicar">Aplicar Ahora</button>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="oferta-card">
+      <div class="oferta-header">
+        <div>
+          <h3>Supervisor de Calidad</h3>
+          <p class="empresa">Exportadora Café Norte</p>
+        </div>
+        <span class="tipo empleo">Tiempo Completo</span>
+      </div>
+      <p class="ubicacion"><i class="fa-solid fa-location-dot"></i> Jinotega</p>
+      <p class="salario">$500 - $800</p>
+      <h4>Requisitos:</h4>
+      <div class="tags">
+        <span>Experiencia de catación</span>
+        <span>Q-Grader Certificado</span>
+        <span>Conocimiento de procesos</span>
+      </div>
+      <button class="btn-aplicar">Aplicar Ahora</button>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="oferta-card">
+      <div class="oferta-header">
+        <div>
+          <h3>Consultor de Café</h3>
+          <p class="empresa">Varios Clientes</p>
+        </div>
+        <span class="tipo freelance">Freelance</span>
+      </div>
+      <p class="ubicacion"><i class="fa-solid fa-location-dot"></i> Remoto / Presencial</p>
+      <p class="salario">$50 - $100 / hora</p>
+      <h4>Requisitos:</h4>
+      <div class="tags">
+        <span>Certificación Internacional</span>
+        <span>Portafolio de Proyectos</span>
+        <span>Inglés Avanzado</span>
+      </div>
+      <button class="btn-aplicar">Aplicar Ahora</button>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="oferta-card">
+      <div class="oferta-header">
+        <div>
+          <h3>Gerente de Cafetería</h3>
+          <p class="empresa">The Coffee Hub</p>
+        </div>
+        <span class="tipo empleo">Tiempo Completo</span>
+      </div>
+      <p class="ubicacion"><i class="fa-solid fa-location-dot"></i> Estelí</p>
+      <p class="salario">$450 - $700</p>
+      <h4>Requisitos:</h4>
+      <div class="tags">
+        <span>Experiencia General</span>
+        <span>Conocimiento P&L</span>
+        <span>Liderazgo de equipos</span>
+      </div>
+      <button class="btn-aplicar">Aplicar Ahora</button>
+    </div>
+
+  </div>
+
+  <p class="mas-oportunidades">Más oportunidades pronto ☕</p>
+</section>
+
+
+<!-- Modal de Aplicación -->
+<div id="modal-aplicar" class="modal">
+  <div class="modal-content">
+    <span class="cerrar">&times;</span>
+    <h2>Aplicar al Puesto</h2>
+    <form id="form-aplicacion">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos por qué te interesa este puesto..." required></textarea>
+
+      <button type="submit" class="btn-enviar">Enviar Solicitud</button>
+    </form>
+  </div>
+</div>
+
+<div id="footer-container"></div>
+
+<!-- Scripts -->
+<script src="js/cargarComponentes.js"></script>
+
+<script>
+// Flecha con desplazamiento suave
+document.querySelector('.scroll-arrow').addEventListener('click', (e) => {
+  e.preventDefault();
+  document.querySelector('#ofertas').scrollIntoView({ behavior: 'smooth' });
+});
+
+// Modal de aplicación
+const modal = document.getElementById('modal-aplicar');
+const cerrar = document.querySelector('.cerrar');
+const formulario = document.getElementById('form-aplicacion');
+
+// Mostrar modal al hacer clic en cualquier botón "Aplicar Ahora"
+document.querySelectorAll('.btn-aplicar').forEach(btn => {
+  btn.addEventListener('click', () => {
+    modal.style.display = 'flex';
+  });
+});
+
+// Cerrar modal al hacer clic en la X
+cerrar.addEventListener('click', () => {
+  modal.style.display = 'none';
+  formulario.reset();
+});
+
+// Cerrar modal al hacer clic fuera del contenido
+window.addEventListener('click', (e) => {
+  if (e.target === modal) {
+    modal.style.display = 'none';
+    formulario.reset();
+  }
+});
+
+// Enviar formulario
+formulario.addEventListener('submit', (e) => {
+  e.preventDefault();
+  alert('Información enviada, pronto obtendrás una respuesta ☕');
+  modal.style.display = 'none';
+  formulario.reset();
+});
+</script>
+
+<!-- Estilos del modal -->
+<style>
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center; align-items: center;
+  transition: 0.3s ease;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  position: relative;
+  animation: aparecer 0.3s ease;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.modal-content label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #555;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: none;
+}
+
+.btn-enviar {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #6b4f36;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-enviar:hover {
+  background-color: #523b28;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #888;
+}
+
+.cerrar:hover {
+  color: #000;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+</style>
+
+
+
+
+
+</body>
+</html>

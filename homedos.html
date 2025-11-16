@@ -1,0 +1,640 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffe Hub</title>
+    <link rel="stylesheet" href="globaldos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="navbardos.css">
+</head>
+<body>
+ <!-- Navbar -->
+  
+<nav class="navbar">
+  <div class="logo-container">
+    <img src="imagenes/CoffeHublogo.png" alt="Logo" class="logo">
+    <div class="logo-text">
+  
+      <p>Academia de Café</p>
+    </div>
+  </div>
+
+  <div class="menu-container">
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#mini-academia">Mini Academia</a></li>
+      <li><a href="#ofertas">Ofertas Laborales</a></li>
+    </ul>
+     <!-- Perfil de usuario -->
+    <div class="user-menu">
+      <div class="user-icon">
+        <img id="navbar-avatar" src="/imagenes/perfil.jpg" alt="Perfil de usuario" class="user-avatar">
+        <span class="username" id="navbar-username">Mi cuenta</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </div>
+      <ul class="dropdown">
+        <li><a href="perfil.html">Ver perfil</a></li>
+        <li><a href="index.html" class="logout">Cerrar sesión</a></li>
+      </ul>
+    </div>
+
+</div>
+</nav>
+
+
+  <!-- Banner -->
+<section id="inicio" class="banner">
+    <div class="banner-overlay">
+      <div class="banner-content">
+        <!-- Lado izquierdo -->
+        <div class="banner-left">
+          <h1><span class="white-text">Aprende el Arte del</span> <span class="orange-text">Café Nicaragüense</span></h1>
+          <p class="banner-subtitle">
+            Descubre los secretos del café de calidad mundial
+            con nuestros cursos especializados. Desde barista principiante hasta experto de cafés de especialidad.
+          </p>
+          <div class="banner-icons">
+            <div class="icon-box">
+              <i class="fas fa-user-graduate fa-2x"></i>
+              <p>500+<br>Estudiantes</p>
+            </div>
+            <div class="icon-box">
+              <i class="fas fa-book fa-2x"></i>
+              <p>5<br>Cursos</p>
+            </div>
+            <div class="icon-box">
+              <i class="fas fa-check-circle fa-2x"></i>
+              <p>100%<br>Práctico</p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Lado derecho -->
+        <div class="banner-right">
+          <div class="liquid-glass">
+            <h2>¿Por qué The Coffee Hub?</h2>
+            <div class="points">
+              <div class="point">
+                <div class="circle">
+                  <div class="inner-circle"></div>
+                </div>
+                <div>
+                  <strong>Instructores Profesionales</strong>
+                  <p>Baristas con experiencia.</p>
+                </div>
+              </div>
+              <div class="point">
+                <div class="circle">
+                  <div class="inner-circle"></div>
+                </div>
+                <div>
+                  <strong>Café Nicaragüense</strong>
+                  <p>Aprende sobre nuestro patrimonio cafetalero.</p>
+                </div>
+              </div>
+              <div class="point">
+                <div class="circle">
+                  <div class="inner-circle"></div>
+                </div>
+                <div>
+                  <strong>Oportunidades Laborales</strong>
+                  <p>Conectamos talento con empleadores.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Introductoria -->
+<section class="intro-section">
+  <div class="intro-container">
+
+    <!-- Título principal -->
+    <h2 class="intro-title">
+      <span class="bienvenido">Bienvenido a</span> 
+      <span class="coffeehub">The Coffee Hub</span>
+    </h2>
+
+    <!-- Texto introductorio -->
+    <p class="intro-text">
+      En The Coffee Hub te damos la bienvenida a un espacio creado para los apasionados del café.
+      Aquí aprenderás a dominar las técnicas, conocer la historia detrás del grano y desarrollar tu
+      propio camino en el mundo del barismo y la cultura cafetera.
+    </p>
+
+    <!-- Video introductorio -->
+    <div class="intro-video">
+      <iframe src="https://drive.google.com/file/d/1zDs133p2k2cVBWGIxoydUSB-Cv3O0NyI/preview" width="640" height="480" allow="autoplay"></iframe>
+    </div>
+
+
+    <!-- Tres cuadros destacados -->
+    <div class="intro-features">
+      <div class="feature-card">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>Aprende</h3>
+        <p>5 cursos especializados de café</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-book-open"></i>
+        <h3>Descubre</h3>
+        <p>Historia y cultura del café nica</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-seedling"></i>
+        <h3>Crece</h3>
+        <p>Oportunidades de emprendimiento</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Sección Cursos -->
+<section id="cursos" class="cursos">
+  <div class="cursos-header">
+    <h2>Nuestros Cursos de Café</h2>
+    <p>
+      Aprende de los mejores con nuestros 5 cursos especializados. 
+      Cada curso está diseñado para llevarte desde principiante a experto.
+    </p>
+  </div>
+
+  <div class="cursos-grid">
+    <!-- Curso 1 -->
+    <div class="curso-card">
+      <img src="imagenes/espresso.jpeg" alt="Espresso Perfecto">
+      <div class="curso-content">
+        <h3>Espresso Perfecto</h3>
+        <p>Domina la técnica de espresso, desde la extracción hasta el crema perfecto.</p>
+        <div class="curso-meta">
+          <span><i class="fa-solid fa-clock"></i> 3 semanas</span>
+          <span><i class="fa-solid fa-user-graduate"></i> 120 estudiantes</span>
+        </div>
+        <h4>Lo que aprenderás</h4>
+        <ul>
+          <li>Molienda perfecta</li>
+          <li>Tiempo de extracción</li>
+          <li>Temperatura ideal</li>
+          <li>Presión correcta</li>
+        </ul>
+        <a href="curso-espresso.html" class="btn-curso">Ver Curso Completo</a>
+      </div>
+    </div>
+
+    <!-- Curso 2 -->
+    <div class="curso-card">
+      <img src="imagenes/artlatte.jpeg" alt="Art Latte">
+      <div class="curso-content">
+        <h3>Art Latte</h3>
+        <p>Crea diseños impresionantes en tu café con técnicas profesionales de Latte Art.</p>
+        <div class="curso-meta">
+          <span><i class="fa-solid fa-clock"></i> 4 semanas</span>
+          <span><i class="fa-solid fa-user-graduate"></i> 95 estudiantes</span>
+        </div>
+        <h4>Lo que aprenderás</h4>
+        <ul>
+          <li>Espumado de leche</li>
+          <li>Técnicas de vertido</li>
+          <li>Diseños básicos</li>
+          <li>Patrones complejos</li>
+        </ul>
+        <a href="curso-latte.html" class="btn-curso">Ver Curso Completo</a>
+      </div>
+    </div>
+
+    <!-- Curso 3 -->
+    <div class="curso-card">
+      <img src="imagenes/capuccino.jpeg" alt="Capuccino Clásico">
+      <div class="curso-content">
+        <h3>Capuchino Clásico</h3>
+        <p>Aprende a preparar el capuchino perfecto con la proporción ideal de café, leche y espuma.</p>
+        <div class="curso-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 semanas</span>
+          <span><i class="fa-solid fa-user-graduate"></i> 40 estudiantes</span>
+        </div>
+        <h4>Lo que aprenderás</h4>
+        <ul>
+          <li>Proporción 1:1:1</li>
+          <li>Textura de espuma</li>
+          <li>Temperatura ideal</li>
+          <li>Presentación</li>
+        </ul>
+        <a href="curso-capuccino.html" class="btn-curso">Ver Curso Completo</a>
+      </div>
+    </div>
+
+    <!-- Curso 4 -->
+    <div class="curso-card">
+      <img src="imagenes/americano.jpeg" alt="Americano Gourmet">
+      <div class="curso-content">
+        <h3>Americano</h3>
+        <p>Descubre las variantes de americano y cómo resaltar los sabores únicos del café nicaragüense.</p>
+        <div class="curso-meta">
+          <span><i class="fa-solid fa-clock"></i> 2 semanas</span>
+          <span><i class="fa-solid fa-user-graduate"></i> 88 estudiantes</span>
+        </div>
+        <h4>Lo que aprenderás</h4>
+        <ul>
+          <li>Dilución perfecta</li>
+          <li>Notas de sabor</li>
+          <li>Origenes regionales</li>
+        </ul>
+        <a href="curso-americano.html" class="btn-curso">Ver Curso Completo</a>
+      </div>
+    </div>
+
+    <!-- Curso 5 -->
+    <div class="curso-card">
+      <img src="imagenes/frappe.jpg" alt="Frappe-de-oreo">
+      <div class="curso-content">
+        <h3>Frappé de Oreo</h3>
+        <p>Método de preparación especial que resalta el dulce de la óreo y sabores complejos del café y crema batida</p>
+        <div class="curso-meta">
+          <span><i class="fa-solid fa-clock"></i> 1 semana</span>
+          <span><i class="fa-solid fa-user-graduate"></i> 75 estudiantes</span>
+        </div>
+        <h4>Lo que aprenderás</h4>
+        <ul>
+          <li>Cantidad de Oreo</li>
+          <li>Preparación del Café</li>
+          <li>Técnicas</li>
+          <li>Decorado</li>
+        </ul>
+        <a href="curso-frappe.html" class="btn-curso">Ver Curso Completo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Banner de Inscripción -->
+<section class="banner-inscripcion">
+  <div class="banner-inscripcion-content">
+    <h2>¿Listo para convertirte en un experto en café?</h2>
+    <p>Únete a más de 500 estudiantes que han transformado su pasión por el café en una carrera exitosa.</p>
+    <a href="cursos.html" class="btn-inscripcion">Ver todos los cursos</a>
+  </div>
+</section>
+
+
+<!-- Mini Academia -->
+<section id="mini-academia" class="mini-academia">
+  <div class="academia-header">
+    <i class="fa-solid fa-book-open fa-2x" style="color:#a0522d;"></i>
+    <h2>Mini Academia</h2>
+    <p>Descubre la rica historia y tradición del café nicaragüense, y entiende por qué somos reconocidos mundialmente por la calidad de nuestro grano.</p>
+  </div>
+
+  <!-- Tabs -->
+  <div class="academia-tabs">
+    <div class="tab active" data-tab="historia">Historia del café</div>
+    <div class="tab" data-tab="cultural">Importancia Cultural</div>
+    <div class="tab" data-tab="gastronomico">Impacto Gastronómico</div>
+  </div>
+
+  <!-- Contenido por tab -->
+  <div class="academia-content">
+
+    <!-- Historia del café -->
+    <div class="tab-content active" id="historia">
+      <div class="historia-container">
+        <div class="historia-texto">
+          <h3>El Viaje del Café en Nicaragua</h3>
+          <p>Nicaragua tiene una historia cafetalera de más de 170 años. Desde las primeras plantaciones en las montañas del norte hasta convertirnos en el país centroamericano con mayor superficie dedicada al cultivo del café.</p>
+          
+          <div class="timeline">
+            <div class="timeline-item">
+              <i class="fa-solid fa-calendar-days"></i>
+              <div>
+                <strong>1850</strong>
+                <p>Llegada del Café<br>El café llega a Nicaragua desde Guatemala, iniciando una revolución agrícola.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <i class="fa-solid fa-calendar-days"></i>
+              <div>
+                <strong>1920</strong>
+                <p>Boom Cafetalero<br>Nicaragua se posiciona como uno de los principales exportadores de café de Centroamérica.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <i class="fa-solid fa-calendar-days"></i>
+              <div>
+                <strong>1980</strong>
+                <p>Cooperativas<br>Surge el movimiento cooperativo que fortalece a los pequeños productores.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <i class="fa-solid fa-calendar-days"></i>
+              <div>
+                <strong>2000</strong>
+                <p>Café de Especialidad<br>Nicaragua gana reconocimiento mundial por sus cafés de alta calidad y sabores únicos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="historia-imagen">
+          <img src="imagenes/historiadelcafe.jpeg" alt="Historia del Café">
+        </div>
+      </div>
+    </div>
+
+    <!-- Importancia Cultural -->
+    <div class="tab-content" id="cultural">
+      <div class="cultural-container">
+        <div class="cultural-cards">
+          <div class="cultural-card" style="background:#a0522d;">
+            <i class="fa-solid fa-heart fa-2x"></i>
+            <h4>Tradición Familiar</h4>
+            <p>El café forma parte integral de las familias nicaragüenses, desde el cultivo hasta la mesa, creando lazos generacionales únicos.</p>
+          </div>
+          <div class="cultural-card" style="background:#13752f;">
+            <i class="fa-solid fa-globe fa-2x"></i>
+            <h4>Identidad Nacional</h4>
+            <p>Nicaragua es conocida mundialmente por su café. Somos el país más grande de Centroamérica y el café es nuestro principal producto de exportación.</p>
+          </div>
+          <div class="cultural-card" style="background:#a0522d;">
+            <i class="fa-solid fa-trophy fa-2x"></i>
+            <h4>Reconocimiento Mundial</h4>
+            <p>Nuestros cafés han ganado premios internacionales y son reconocidos por su calidad excepcional y perfiles de sabor únicos.</p>
+          </div>
+        </div>
+
+        <div class="regiones-cafe">
+          <h3>Regiones Cafetaleras de Nicaragua</h3>
+          <div class="regiones-cards">
+            <div class="region-card">
+              <i class="fa-solid fa-location-dot fa-2x"></i>
+              <h4>Jinotega</h4>
+              <p>Café de montaña con notas florales y cítricas</p>
+              <small>1,200-1,700 msnm</small>
+            </div>
+            <div class="region-card">
+              <i class="fa-solid fa-location-dot fa-2x"></i>
+              <h4>Matagalpa</h4>
+              <p>Sabor balanceado con toques de chocolate y nueces</p>
+              <small>1,000-1,400 msnm</small>
+            </div>
+            <div class="region-card">
+              <i class="fa-solid fa-location-dot fa-2x"></i>
+              <h4>Nueva Segovia</h4>
+              <p>Acidez brillante con notas frutales</p>
+              <small>1,300-1,600 msnm</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <div id="gastronomico" class="tab-content">
+  <div class="gastronomico-container">
+    <h3>Revolución Gastronómica del Café</h3>
+    <div class="gastronomico-grid">
+      <!-- Columna izquierda: 3 cuadros blancos -->
+      <div class="gastronomico-left">
+        <div class="gas-card">
+          <h4>Café de Tercera Ola</h4>
+          <p>Nicaragua lidera el movimiento del café de especialidad en Centroamérica, con fincas que producen cafés con puntuaciones superiores a 85 puntos.</p>
+        </div>
+        <div class="gas-card">
+          <h4>Innovación en Procesos</h4>
+          <p>Nuestros productores experimentan con fermentaciones controladas, procesamiento honey y natural, creando perfiles de sabor únicos.</p>
+        </div>
+        <div class="gas-card">
+          <h4>Sostenibilidad</h4>
+          <p>Comprometidos con prácticas sustentables que preservan el medio ambiente y garantizan la calidad para futuras generaciones.</p>
+        </div>
+      </div>
+
+      <!-- Columna derecha: 2 cuadros café y verde -->
+      <div class="gastronomico-right">
+        <div class="impacto-economico">
+          <h4>Impacto Económico</h4>
+          <div class="tabla-impacto">
+            <div><span>Familias Productoras:</span><span>44,000+</span></div>
+            <div><span>Empleos Directos:</span><span>280,000+</span></div>
+            <div><span>% del PIB Agrícola:</span><span>15%</span></div>
+            <div><span>Área Cultivada:</span><span>150,000 ha</span></div>
+          </div>
+        </div>
+        <div class="impacto-verde">
+          <h4>Café & Turismo</h4>
+          <p>El café impulsa el turismo rural, con rutas cafetaleras que atraen a visitantes de todo el mundo para conocer nuestros procesos artesanales.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="ofertas" class="emprendimiento">
+  <div class="container">
+    <!-- Título principal -->
+    <h2 class="emprendimiento-title">Emprendimiento y Oportunidades Laborales</h2>
+    <p class="emprendimiento-text">
+      Transformamos tu pasión por el café en oportunidades reales de negocio y empleo.
+      Descubre cómo nuestros graduados han construido carreras exitosas.
+    </p>
+
+    <!-- Subtítulo -->
+    <h3 class="emprendimiento-subtitle">Oportunidades de Emprendimiento</h3>
+    <p class="emprendimiento-text">
+      Convierte tu conocimiento en café en un negocio rentable.
+    </p>
+
+    <!-- Grid 2x2 -->
+    <div class="emprendimiento-grid">
+      <!-- Card 1 -->
+      <div class="emprendimiento-card">
+        <div class="card-header">
+          <i class="fa-solid fa-briefcase icon"></i>
+          <div>
+            <h4>Cafeterías de especialidad</h4>
+            <p class="precio">$2,000-$5,000/mes</p>
+          </div>
+        </div>
+        <p>Abre tu propia cafetería con innovaciones y productos únicos.</p>
+        <ul class="requisitos">
+          <li><i class="fa-solid fa-check"></i> Curso de barista</li>
+          <li><i class="fa-solid fa-check"></i> Conocimiento de negocio</li>
+          <li><i class="fa-solid fa-check"></i> Ubicación estratégica</li>
+        </ul>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="emprendimiento-card">
+        <div class="card-header">
+          <i class="fa-solid fa-arrow-trend-up icon"></i>
+          <div>
+            <h4>Franquicias de café</h4>
+            <p class="precio">$3,000-$7,000/mes</p>
+          </div>
+        </div>
+        <p>Lleva tu marca a múltiples ubicaciones con apoyo profesional.</p>
+        <ul class="requisitos">
+          <li><i class="fa-solid fa-check"></i> Curso avanzado de barista</li>
+          <li><i class="fa-solid fa-check"></i> Gestión de franquicias</li>
+          <li><i class="fa-solid fa-check"></i> Marketing estratégico</li>
+        </ul>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="emprendimiento-card">
+        <div class="card-header">
+          <i class="fa-solid fa-users icon"></i>
+          <div>
+            <h4>Consultoría cafetera</h4>
+            <p class="precio">$1,500-$4,000/mes</p>
+          </div>
+        </div>
+        <p>Asesora a otros negocios para mejorar su calidad de café y servicio.</p>
+        <ul class="requisitos">
+          <li><i class="fa-solid fa-check"></i> Experiencia en cafés de especialidad</li>
+          <li><i class="fa-solid fa-check"></i> Habilidades de consultoría</li>
+          <li><i class="fa-solid fa-check"></i> Red de contactos</li>
+        </ul>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="emprendimiento-card">
+        <div class="card-header">
+          <i class="fa-solid fa-dollar-sign icon"></i>
+          <div>
+            <h4>Inversión en tostadores</h4>
+            <p class="precio">$5,000-$10,000/mes</p>
+          </div>
+        </div>
+        <p>Invierte en tu propio tostador y vende café de alta calidad.</p>
+        <ul class="requisitos">
+          <li><i class="fa-solid fa-check"></i> Conocimiento de tostado</li>
+          <li><i class="fa-solid fa-check"></i> Capital inicial</li>
+          <li><i class="fa-solid fa-check"></i> Plan de negocio sólido</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Banner de oportunidades -->
+<section class="banner-inscripcion">
+  <div class="banner-inscripcion-content">
+    <i class="fa-solid fa-bullseye banner-icon"></i>
+    <h2>¿Listo para construir tu futuro en el café?</h2>
+    <p>Únete a nuestra red de profesionales exitosos. Te ayudamos no solo a 
+aprender, sino a conectarte con oportunidades reales de trabajo y 
+emprendimientos.</p>
+    <a href="oportunidades.html" class="btn-inscripcion">Ver más oportunidades</a>
+  </div>
+</section>
+
+
+<!-- Donde se insertará el footer -->
+<div id="footer-container"></div>
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+  const tabs = document.querySelectorAll(".academia-tabs .tab");
+  const contents = document.querySelectorAll(".tab-content");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      const target = tab.getAttribute("data-tab");
+
+      // Desactivar todas las tabs
+      tabs.forEach(t => t.classList.remove("active"));
+      // Activar la tab seleccionada
+      tab.classList.add("active");
+
+      // Ocultar todos los contenidos
+      contents.forEach(c => c.classList.remove("active"));
+      // Mostrar contenido correspondiente
+      const activeContent = document.getElementById(target);
+      if(activeContent) {
+        activeContent.classList.add("active");
+      }
+    });
+  });
+});
+</script>
+
+<script>
+  // Scroll reveal simple
+  document.addEventListener("DOMContentLoaded", () => {
+    const footer = document.querySelector(".reveal-footer");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            footer.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(footer);
+  });
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const userMenu = document.querySelector(".user-menu");
+
+  // Alternar menú del perfil
+  userMenu.addEventListener("click", () => {
+    userMenu.classList.toggle("active");
+  });
+
+  // Cerrar el menú si se hace clic fuera
+  document.addEventListener("click", (e) => {
+    if (!userMenu.contains(e.target)) {
+      userMenu.classList.remove("active");
+    }
+  });
+
+  // Cursos desbloqueados (ya no muestran modal)
+  const cursoBtns = document.querySelectorAll(".btn-curso");
+  cursoBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      window.location.href = "curso-detalle.html"; // o la página real del curso
+    });
+  });
+});
+</script>
+
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+  const avatar = document.getElementById("navbar-avatar");
+  const username = document.getElementById("navbar-username");
+
+  const nombre = localStorage.getItem("perfil_nombre");
+  const imagen = localStorage.getItem("perfil_imagen");
+
+  // Actualiza el nombre (si existe)
+  if (nombre && username) username.textContent = nombre;
+
+  // Actualiza la imagen (si existe)
+  if (imagen && avatar) avatar.src = imagen;
+});
+</script>
+
+<script src="js/cargarComponentes.js"></script>
+
+
+
+  
+</body>
+</html>

@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: #333;
+}
+
+/* Navbar CSS */
+html {
+  scroll-behavior: smooth;
+  margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding-top: 78px;
+}
+
+  
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.menu-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+  
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+  
+.logo {
+    width: 100px;
+    margin-right: 10px;
+    margin-left: 30px;
+}
+  
+  
+.logo-text p {
+    margin: 0;
+    font-size: 1tpx;
+    color: #804904;
+}
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    margin-right: 40px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .nav-links a:hover {
+    color: #a0522d;
+  }
+
+  /* ==== PERFIL EN NAVBAR ==== */
+.user-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.username {
+    color: black;
+}
+
+.user-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff914d;
+}
+
+.user-menu .dropdown {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: #2b170f;
+  border-radius: 10px;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  display: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  min-width: 180px;
+  z-index: 1000;
+}
+
+.user-menu .dropdown li {
+  text-align: left;
+}
+
+.user-menu .dropdown a {
+  display: block;
+  padding: 10px 15px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.user-menu .dropdown a:hover {
+  background: #a04914;
+}
+
+
+.user-menu.active .dropdown {
+  display: block;
+}
+
+
+
+/* Fondo degradado animado */
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(-45deg, #ff914d, #141976, #13752f, #804904);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  z-index: -1;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Contenedor principal */
+.perfil-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding-top: 100px;
+}
+
+.perfil-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 20px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  backdrop-filter: blur(8px);
+}
+
+.perfil-card h2 {
+  color: #2b170f;
+  margin-bottom: 10px;
+}
+
+.perfil-card p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.foto-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto-section img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #13752f;
+  margin-bottom: 10px;
+}
+
+#foto-input {
+  display: block;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 15px;
+  transition: border 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #13752f;
+  outline: none;
+}
+
+.btn-submit {
+  background-color: #13752f;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #1ebf3e;
+}
+
+@media screen and (max-width: 768px) {
+ 
+  .logo {
+    width: 70px;
+  }
+
+  /* Ocultar texto del logo en móvil */
+  .logo-text {
+    display: none;
+  }
+
+  /* Reducir espacio de links */
+  .nav-links {
+    gap: 10px;
+    font-size: 14px;
+  }
+
+ 
+  .menu-container {
+    gap: 0px;
+  }
+}

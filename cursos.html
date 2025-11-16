@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursos - The Coffee Hub</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="navbardos.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="cursos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar (automática) -->
+  <div id="navbar-container"></div>
+
+  <!-- Banner -->
+  <section class="banner-cursos">
+    <div class="overlay"></div>
+    <div class="banner-text">
+      <h1>Nuestros Cursos</h1>
+      <p>Formamos baristas y amantes del café con pasión ☕</p>
+      <a href="#cursos" class="scroll-arrow">
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section id="cursos" class="cursos-section">
+    <div class="cursos-grid">
+
+      <!-- Curso 1 -->
+      <div class="curso-card">
+        <img src="imagenes/espresso.jpeg" alt="Curso Espresso Perfecto">
+        <h3>Espresso Perfecto</h3>
+        <p>Aprende a dominar la extracción perfecta del espresso y sus variantes.</p>
+        <a href="curso-espresso.html" class="btn-ver">Ver más</a>
+      </div>
+
+      <!-- Curso 2 -->
+      <div class="curso-card">
+        <img src="imagenes/artlatte.jpeg" alt="Curso Arte Latte">
+        <h3>Arte Latte</h3>
+        <p>Convierte la leche y el café en obras de arte con técnicas profesionales.</p>
+        <a href="curso-latte.html" class="btn-ver">Ver más</a>
+      </div>
+
+      <!-- Curso 3 -->
+      <div class="curso-card">
+        <img src="imagenes/capuccino.jpeg" alt="Curso Capuccino Clásico">
+        <h3>Capuchino Clásico</h3>
+        <p>Domina la espuma perfecta y la proporción ideal para un capuchino exquisito.</p>
+        <a href="curso-capuccino.html" class="btn-ver">Ver más</a>
+      </div>
+
+      <!-- Curso 4 -->
+      <div class="curso-card">
+        <img src="imagenes/americano.jpeg" alt="Curso Americano">
+        <h3>Americano</h3>
+        <p>Descubre la historia y preparación del café Americano con estilo barista.</p>
+        <a href="curso-americano.html" class="btn-ver">Ver más</a>
+      </div>
+
+      <!-- Curso 5 -->
+      <div class="curso-card">
+        <img src="imagenes/frappe.jpg" alt="Curso Frappé de Oreo">
+        <h3>Frappé de Oreo</h3>
+        <p>Aprende a preparar uno de los favoritos del público: cremoso, frío y delicioso.</p>
+        <a href="curso-frappe.html" class="btn-ver">Ver más</a>
+      </div>
+
+    </div>
+
+    <!-- Mensaje final -->
+    <div class="mas-cursos">
+      <h2>¡Más cursos muy pronto!</h2>
+      <p>Estamos preparando nuevas experiencias para ti, mantente pendiente 👀</p>
+      <i class="fa-solid fa-mug-saucer fa-2x"></i>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/cargarComponentes.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Flecha con desplazamiento suave
+      const scrollArrow = document.querySelector(".scroll-arrow");
+      if (scrollArrow) {
+        scrollArrow.addEventListener("click", (e) => {
+          e.preventDefault();
+          document.querySelector("#cursos").scrollIntoView({ behavior: "smooth" });
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

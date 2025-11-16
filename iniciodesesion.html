@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión | Coffee Garden</title>
+  <link rel="stylesheet" href="iniciodesesion.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="imagenes/CoffeHublogo.png" alt="Logo" class="logo">
+      <div class="logo-text">
+        <p>Academia de Café</p>
+      </div>
+    </div>
+
+    <div class="menu-container">
+      <ul class="nav-links">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#cursos">Cursos</a></li>
+        <li><a href="index.html#mini-academia">Mini Academia</a></li>
+        <li><a href="index.html#ofertas">Ofertas Laborales</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Fondo degradado animado -->
+  <div class="animated-bg"></div>
+
+  <!-- Contenedor principal -->
+  <section class="login-container">
+    <div class="form-box">
+      <h2>Bienvenido de nuevo ☕</h2>
+      <p>Accede a tu cuenta para continuar aprendiendo</p>
+
+      <form id="login-form">
+        <div class="input-group">
+          <label>Correo electrónico</label>
+          <input type="email" id="correo" placeholder="tuemail@gmail.com" required>
+        </div>
+
+        <div class="input-group">
+          <label>Contraseña</label>
+          <input type="password" id="contrasena" placeholder="Tu contraseña" required>
+        </div>
+
+        <button type="submit" class="btn-submit">Iniciar sesión</button>
+
+        <p class="signup-text">
+          ¿Aún no tienes cuenta? <a href="inscripcion.html">Crea una aquí</a>
+        </p>
+      </form>
+    </div>
+
+    <!-- Imagen lateral -->
+    <div class="image-box">
+      <img src="imagenes/banner3.jpg" alt="Taza de café login">
+      <div class="decor decor1"></div>
+      <div class="decor decor2"></div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById("login-form");
+
+    // Guardar datos escritos
+    window.addEventListener("load", () => {
+      ["correo"].forEach(id => {
+        const saved = localStorage.getItem(id);
+        if (saved) document.getElementById(id).value = saved;
+      });
+    });
+
+    form.addEventListener("input", (e) => {
+      localStorage.setItem(e.target.id, e.target.value);
+    });
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      
+      localStorage.clear();
+      window.location.href = "homedos.html"; // redirige al home con perfil
+    });
+  </script>
+</body>
+</html>

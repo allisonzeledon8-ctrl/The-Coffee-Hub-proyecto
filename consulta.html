@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio</title>
+    <link rel="stylesheet" href="consul.css">
+    <link rel="stylesheet" href="navbardos.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="globaldos.css">
+  <link rel="stylesheet" href="sobre.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar (automática) -->
+  <div id="navbar-container"></div>
+
+    <section class="faq-section">
+  <div class="faq-container">
+    <h1>Consultorio</h1>
+    <p class="subtitle">Resolvemos tus dudas</p>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Cuántos cursos ofrece la academia?</button>
+      <div class="faq-answer">
+        <p>Actualmente contamos con 5 cursos especializados en café.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Necesito experiencia previa?</button>
+      <div class="faq-answer">
+        <p>No, nuestros cursos son para todos los niveles, desde principiantes hasta avanzados.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Todos los cursos son digitales?</button>
+      <div class="faq-answer">
+        <p>Sí, todos los cursos son digitales para otorgar al usuario un fácil acceso a ellos desde cualquier lugar.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Cuánto tiempo llevará aprender cada curso?</button>
+      <div class="faq-answer">
+        <p>No hay un tiempo estimado ya que todos aprenden a su ritmo pero nuestro equipo se encargo de que cada curso sea lo más sencillo de aprender posible.</p>
+    </div>
+
+    <br>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Habrán más cursos en el futuro?</button>
+      <div class="faq-answer">
+        <p>Por supuesto, Nuestro equipo trabajará con mucho esfuerzo para traer más cursos en el futuro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer global -->
+  <div id="footer-container"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/cargarComponentes.js"></script>
+
+<script>
+  // Acordeón FAQ
+  const faqs = document.querySelectorAll(".faq-question");
+  faqs.forEach(faq => {
+    faq.addEventListener("click", () => {
+      faq.nextElementSibling.classList.toggle("active");
+      faq.classList.toggle("open");
+    });
+  });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+.team-section {
+  padding: 100px 5%;
+  background-color: #ffffff;
+}
+
+.team-section h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #8b5e3c;
+  margin-bottom: 10px;
+}
+
+.team-section .subtitle {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #444;
+  margin-bottom: 50px;
+}
+
+.team-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  color: #4b2e16;
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  color: #555;
+}

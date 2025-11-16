@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Perfil | Coffee Garden</title>
+  <link rel="stylesheet" href="perfil.css">
+  <link rel="stylesheet" href="globaldos.css">
+</head>
+<body>
+
+ <div id="navbar-container"></div>
+
+  <!-- Fondo -->
+  <div class="animated-bg"></div>
+
+  <section class="perfil-container">
+    <div class="perfil-card">
+      <h2>Editar Perfil</h2>
+      <p>Actualiza tu información y haz que tu perfil brille ☕</p>
+
+      <div class="foto-section">
+        <img id="preview-img" src="imagenes/default-user.png" alt="Foto de perfil">
+        <input type="file" id="foto-input" accept="image/*">
+      </div>
+
+      <div class="input-group">
+        <label>Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Tu nombre">
+      </div>
+
+      <div class="input-group">
+        <label>Descripción breve</label>
+        <textarea id="descripcion" placeholder="Cuéntanos algo sobre ti..." rows="4"></textarea>
+      </div>
+
+      <button id="guardar-btn" class="btn-submit">Guardar cambios</button>
+    </div>
+  </section>
+
+  <script src="js/cargarComponentes.js"></script>
+
+
+  <script>
+    const fotoInput = document.getElementById("foto-input");
+    const previewImg = document.getElementById("preview-img");
+    const nombreInput = document.getElementById("nombre");
+    const descripcionInput = document.getElementById("descripcion");
+    const guardarBtn = document.getElementById("guardar-btn");
+
+    // Cargar datos guardados
+    window.addEventListener("load", () => {
+      const nombre = localStorage.getItem("perfil_nombre");
+      const descripcion = localStorage.getItem("perfil_descripcion");
+      const imagen = localStorage.getItem("perfil_imagen");
+
+      if (nombre) nombreInput.value = nombre;
+      if (descripcion) descripcionInput.value = descripcion;
+      if (imagen) previewImg.src = imagen;
+    });
+
+    // Previsualizar imagen y guardar
+    fotoInput.addEventListener("change", () => {
+      const file = fotoInput.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = () => {
+          previewImg.src = reader.result;
+          localStorage.setItem("perfil_imagen", reader.result);
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    // Guardar nombre y descripción
+    guardarBtn.addEventListener("click", () => {
+      localStorage.setItem("perfil_nombre", nombreInput.value);
+      localStorage.setItem("perfil_descripcion", descripcionInput.value);
+      alert("✅ Cambios guardados con éxito.");
+      window.location.href = "homedos.html";
+    });
+  </script>
+
+</body>
+</html>

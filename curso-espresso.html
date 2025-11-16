@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Espresso Perfecto - The Coffee Hub</title>
+
+  <!-- archivos -->
+  <link rel="stylesheet" href="navbardos.css">
+  <link rel="stylesheet" href="espresso.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="curso.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar global -->
+  <div id="navbar-container"></div>
+
+   <!-- =====================
+        SECCIÓN DE CURSO
+  ====================== -->
+  <section class="curso-main">
+    <!-- Video -->
+    <div class="curso-video">
+        <iframe src="https://drive.google.com/file/d/1CfBzdxIYe8tkMfyLsGpZQQjHMT-R3ld-/preview" width="640" height="480" allow="autoplay"></iframe>
+    </div>
+
+    <!-- Info del curso -->
+    <div class="curso-info">
+      <h1>Espresso Perfecto</h1>
+      <p class="subtitulo">Domina la técnica de espresso, desde la extracción hasta el crema perfecto.</p>
+
+      <h2>Lo que aprenderás</h2>
+      <ul class="aprendizaje">
+        <li>Molienda perfecta</li>
+        <li>Temperatura ideal</li>
+        <li>Tiempo de extracción</li>
+        <li>Presión correcta</li>
+      </ul>
+
+      <span class="nivel">Principiante</span>
+
+      <h2>Comprueba lo aprendido</h2>
+      <button id="btn-quiz" class="btn-quiz">Quiz</button>
+    </div>
+  </section>
+
+  <!-- SECCIÓN INTRO QUIZ -->
+  <section class="quiz-intro-section">
+    <p class="quiz-intro-text">
+      Pon a prueba tus conocimientos con nuestros quizzez interactivos y descubre qué tanto sabes sobre el mundo del café.
+    </p>
+
+    <div class="quiz-intro-center">
+      <button id="btn-quiz" class="btn-main">Quiz de café</button>
+    </div>
+
+    <div class="quiz-categorias">
+      <div class="quiz-card nivel-principiante selected" data-level="beginner">
+        <div class="card-icon"><i class="fa-regular fa-star"></i></div>
+        <h3>Básicos del Café</h3>
+        <p class="card-desc">Pon a prueba tus conocimientos básicos sobre el café</p>
+        <span class="badge small green">Principiante</span>
+      </div>
+
+      <div class="quiz-card nivel-intermedio" data-level="intermediate">
+        <div class="card-icon"><i class="fa-regular fa-star"></i></div>
+        <h3>Café Nicaragüense</h3>
+        <p class="card-desc">Descubre cuánto sabes sobre el café de Nicaragua</p>
+        <span class="badge small orange">Intermedio</span>
+      </div>
+
+      <div class="quiz-card nivel-avanzado" data-level="advanced">
+        <div class="card-icon"><i class="fa-regular fa-star"></i></div>
+        <h3>Técnicas de Barista</h3>
+        <p class="card-desc">Evalúa tus habilidades como barista profesional</p>
+        <span class="badge small brown">Avanzado</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENEDOR DEL QUIZ -->
+  <section id="quiz-section" class="quiz-section hidden">
+    <div id="quiz-container" class="quiz-container">
+      <!-- Cabecera del quiz -->
+      <div class="quiz-header">
+        <div>
+          <h2 id="quiz-title">Básicos del Café</h2>
+          <p id="quiz-sub" class="sub-muted">Pregunta <span id="current-num">1</span> de <span id="total-num">3</span></p>
+        </div>
+
+        <div class="header-right">
+          <div id="nivel-badge" class="badge green">Principiante</div>
+        </div>
+      </div>
+
+      <!-- barra de progreso -->
+      <div class="progress-bar" aria-hidden="true">
+        <div id="progress-fill"></div>
+      </div>
+
+      <!-- Contenido: pregunta + opciones -->
+      <div id="quiz-inner" class="quiz-inner">
+        <h3 id="quiz-question" class="quiz-question">¿Cuál es el método de extracción más rápido?</h3>
+
+        <div id="quiz-options" class="quiz-options-grid">
+          <!-- Opciones generadas por JS -->
+        </div>
+
+        <div class="verify-wrap">
+          <button id="verify-btn" class="btn-verify" disabled>Enviar Respuesta</button>
+        </div>
+      </div>
+
+      <!-- FEEDBACK -->
+      <div id="quiz-feedback" class="quiz-feedback hidden">
+        <div class="feedback-left">
+          <!-- ruta -->
+          <img id="feedback-img" src="imagenes/correcto.png" alt="Feedback personaje">
+        </div>
+
+        <div class="feedback-right">
+          <p><strong>Explicación:</strong> <span id="feedback-text">Texto de explicación</span></p>
+          <div class="feedback-actions">
+            <button id="next-btn" class="btn-next">Siguiente</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer global -->
+  <div id="footer-container"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/cargarComponentes.js"></script>
+  <script src="js/curso.js"></script>
+</body>
+</html>

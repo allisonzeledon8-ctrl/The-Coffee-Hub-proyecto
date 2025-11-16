@@ -1,0 +1,65 @@
+/* ==== PERFIL EN NAVBAR ==== */
+.user-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.username {
+    color: black;
+}
+
+.user-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff914d;
+}
+
+.user-menu .dropdown {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: #2b170f;
+  border-radius: 10px;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  display: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  min-width: 180px;
+  z-index: 1000;
+}
+
+.user-menu .dropdown li {
+  text-align: left;
+}
+
+.user-menu .dropdown a {
+  display: block;
+  padding: 10px 15px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.user-menu .dropdown a:hover {
+  background: #a04914;
+}
+
+/* Mostrar el menú cuando esté activo */
+.user-menu.active .dropdown {
+  display: block;
+}
+
+
